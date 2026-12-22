@@ -1,25 +1,36 @@
 # Showdist F-Droid repo
 
-An F-Droid repository for Showdist,
-an AR tape measure and bubble level for Android. No ads, no account, works offline.
+Showdist is an AR tape measure and bubble level for Android. It works offline, has no ads and requires no account.
 
 <img src="showdist-repo.png" width="96">
 
-## Add the repo
+## What’s new in Showdist 1.6
 
-In the F-Droid app, go to **Settings → Repositories → +** and add:
+- **Connected and Separate modes.** Choose Connected to trace a continuous path around a room. Choose Separate to measure individual lines, such as a table’s length and width.
+- **Clearer instructions.** On-screen prompts guide you through placing points. Tap **Save** for a connected path or **Done** for separate lines. You can still press and hold to save.
+- **Estimated distances.** The ≈ symbol means “approximately.” Check critical dimensions with a tape measure.
+- **Leveler direction.** Arrows show which way the bubble has moved. Screen readers announce the same direction.
+- **History timestamps.** Each entry shows the date and time you saved it, making similar measurements easier to tell apart.
+
+## Install or update
+
+**Already using this repository?** Refresh your repositories in F-Droid, open **Showdist** and tap **Update** if available.
+
+### First installation
+
+In the F-Droid app, go to **Settings → Repositories → +** and add this address.
 
 ```
 https://carlosantoniocruz.github.io/fdroid/repo?fingerprint=0E388F97C5AA696BAC88483E8B9423590223E2AF06954483282951D970555554
 ```
 
-Or scan this QR code with your phone:
+You can also scan this QR code with your phone.
 
 <img src="showdist-fdroid-qr.png" width="200">
 
 Then search for **Showdist** and install it.
 
-## Apps
+## Release details
 
 | App | Version | Package |
 |---|---|---|
