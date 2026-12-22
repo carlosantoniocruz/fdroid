@@ -11,7 +11,7 @@
 
 ## Official links
 
-[Install or update](#install-or-update) · [What’s new](#release-notes) · [Privacy policy](https://carlosantoniocruz.github.io/showdist-privacy/) · [Report an issue](https://github.com/carlosantoniocruz/fdroid/issues)
+[Install or update](#install-or-update) · [What’s new](#release-notes) · [Privacy policy](https://carlosantoniocruz.github.io/showdist-privacy/) · [Report an issue](https://github.com/carlosantoniocruz/fdroid/issues) · [X (@shcarlosconfigs)](https://x.com/shcarlosconfigs)
 
 ## Install or update
 
