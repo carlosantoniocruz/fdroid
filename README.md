@@ -2,7 +2,7 @@
 
 Showdist is an AR tape measure and bubble level for Android. It works offline, has no ads and requires no account.
 
-<img src="showdist-repo.png" width="96">
+<img src="showdist-repo.png" alt="Showdist app icon" width="96">
 
 ## What’s new in Showdist 1.6
 
