@@ -2,21 +2,21 @@ Showdist is a tape measure and a bubble level in your pocket. It opens straight 
 
 MEASURE IN AR
 • Aim the dot and tap the capture button to place points. Each segment shows its length, and a running total adds them up.
-• Chain up to 24 points to trace a room, a counter or a garden bed, or switch to Group to measure separate lines, such as a room's length, width and height.
+• Choose Connected to link up to 24 points to trace a room, a counter or a garden bed, or switch to Separate to measure separate lines, such as a room's length, width and height.
 • Tag a group's lines as length, width and height to get floor area and volume.
 • Points lock on plain walls as well as floors and tables.
 • Feet and inches to the nearest half inch, or metres and centimetres. Switch any time, even mid-measurement.
 
 SAVE, REVISIT, SHARE
-• Hold anywhere on the screen to save a measurement to History.
-• Each saved measurement keeps its shape as a thumbnail and opens to show every segment length.
+• Tap Save for a connected path or Done for separate lines. You can also hold anywhere to save.
+• History shows the date and time of each measurement. Each saved path keeps its shape as a thumbnail and opens to show every segment length.
 • View in AR: project a saved measurement back into the room to check it against the real thing.
 • Export a clean PDF report of one or many measurements, with a scaled diagram of each shape, or copy and share them as text.
 
 LEVEL
 • Tube level: hold the phone against a wall, frame or shelf. Works upright and on either side.
 • Bullseye level: lay the phone flat to check a surface on two axes at once.
-• A readout to a tenth of a degree, and a zero button to calibrate against a surface you trust.
+• Read angles to a tenth of a degree. Arrows and screen reader descriptions indicate the bubble’s direction. Tap zero to set a reference angle.
 
 BUILT FOR ONE HAND
 • Every control sits in one row at the bottom, within reach of your thumb, with a left-handed option.

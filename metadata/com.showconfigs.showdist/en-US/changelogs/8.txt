@@ -1,0 +1,5 @@
+- Choose Connected for one continuous path or Separate for individual lines.
+- Clearer prompts guide you through placing points and saving measurements.
+- The ≈ symbol marks estimated distances.
+- Leveler arrows and screen reader descriptions tell you which way the bubble has moved.
+- History now shows when each measurement was saved.

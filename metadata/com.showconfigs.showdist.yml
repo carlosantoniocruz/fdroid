@@ -9,5 +9,9 @@ AntiFeatures:
     en-US: Requires Google Play Services for AR (ARCore), which is proprietary.
 
 AutoName: Showdist
-CurrentVersion: '1.5'
-CurrentVersionCode: 7
+CurrentVersion: '1.6'
+CurrentVersionCode: 8
+
+Builds:
+  - versionName: '1.6'
+    versionCode: 8
